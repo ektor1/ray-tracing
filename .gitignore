@@ -1,3 +1,14 @@
+# Editor settings
+.vscode/
+.idea/
+*.code-workspace
+.clangd/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
 # Prerequisites
 *.d
 
